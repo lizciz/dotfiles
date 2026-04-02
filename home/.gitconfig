@@ -1,0 +1,19 @@
+[user]
+    name = Mattias Nordahl
+    email = lizciz@gmail.com
+[core]
+    editor = nano
+    autocrlf = false
+[filter "lfs"]
+    process = git-lfs filter-process
+    required = true
+    clean = git-lfs clean -- %f
+    smudge = git-lfs smudge -- %f
+
+
+[includeIf "gitdir:/home/mattias/git/work-repos/"]
+    path = /home/mattias/.gitconfig-work
+[pull]
+	rebase = true
+[init]
+	defaultBranch = main

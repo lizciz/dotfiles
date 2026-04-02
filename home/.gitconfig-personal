@@ -1,0 +1,11 @@
+[user]
+    name = Mattias Nordahl
+    email = lizciz@gmail.com
+[core]
+    editor = nano
+    autocrlf = false
+[filter "lfs"]
+    process = git-lfs filter-process
+    required = true
+    clean = git-lfs clean -- %f
+    smudge = git-lfs smudge -- %f
