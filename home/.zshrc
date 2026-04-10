@@ -124,13 +124,8 @@ setopt HIST_IGNORE_ALL_DUPS HIST_SAVE_NO_DUPS SHARE_HISTORY
 autoload -Uz compinit && compinit
 
 
-
-# Env
-export ELEVENLABS_API_KEY="sk_c6973ee01656386b2edb97d0eed76415e6161eca34c44ed3"
-export GITLAB_PYSCRIPT_TOKEN="glpat-rOqQ4tpe5KxtALDG4lOuqG86MQp1OjF6CA.01.0y1l1nesr"
-export OPENAI_API_KEY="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"
-export PWA_LICENSE="9F8C4E9C-0BB1-487D-B63C-7928FC8F4B27"
-export VENICE_AI_API_KEY="odhcccDZm-RIuvzqM3qCjC9_0IDWUh-FuYEaCsvdo8"
+# env - load from private file, not version controlled!
+[[ -f ~/.env.private ]] && source ~/.env.private
 
 
 # pyenv
