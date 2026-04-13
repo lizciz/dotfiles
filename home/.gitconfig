@@ -2,7 +2,7 @@
     name = Mattias Nordahl
     email = lizciz@gmail.com
 [core]
-    editor = nano
+	editor = nvim
     autocrlf = false
 	excludesfile = /home/mattias/.gitignore_global
 [filter "lfs"]
